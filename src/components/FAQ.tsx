@@ -25,40 +25,40 @@ const faqs = [
   },
   {
     q: "Is parking easy?",
-    a: "Free parking right out front on South Fraser Way, plus accessible street and lot parking nearby.",
+    a: "Yes! Free parking right out front on South Fraser Way, plus accessible street and lot parking nearby. Ground floor entrance with wheelchair accessibility.",
   },
 ];
 
 export function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
   return (
-    <section className="py-24 md:py-36 bg-onyx">
+    <section className="py-24 md:py-36 bg-cream">
       <div className="max-w-3xl mx-auto px-6 md:px-10">
         <Reveal>
           <div className="text-center mb-14">
-            <span className="text-[10px] uppercase tracking-[0.35em] text-gold">Good To Know</span>
-            <h2 className="mt-4 font-display text-4xl md:text-5xl text-ivory text-balance">
+            <span className="text-[10px] uppercase tracking-[0.35em] text-walnut font-medium">Good To Know</span>
+            <h2 className="mt-4 font-display text-4xl md:text-5xl text-espresso text-balance">
               Questions, answered.
             </h2>
           </div>
         </Reveal>
 
         <Reveal>
-          <ul className="divide-y divide-white/10 border-y border-white/10">
+          <ul className="divide-y divide-cashmere border-y border-cashmere">
             {faqs.map((f, i) => {
               const isOpen = open === i;
               return (
                 <li key={f.q}>
                   <button
                     onClick={() => setOpen(isOpen ? null : i)}
-                    className="w-full py-5 md:py-6 flex items-center justify-between gap-6 text-left text-ivory hover:text-gold transition-colors"
+                    className="w-full py-6 md:py-7 flex items-center justify-between gap-6 text-left text-espresso hover:text-walnut transition-colors min-h-[48px]"
                     aria-expanded={isOpen}
                   >
                     <span className="font-display text-lg md:text-xl">{f.q}</span>
                     {isOpen ? (
-                      <Minus className="w-5 h-5 shrink-0 text-gold" />
+                      <Minus className="w-6 h-6 shrink-0 text-walnut" aria-hidden="true" />
                     ) : (
-                      <Plus className="w-5 h-5 shrink-0" />
+                      <Plus className="w-6 h-6 shrink-0 text-espresso/60" aria-hidden="true" />
                     )}
                   </button>
                   <div
@@ -66,7 +66,7 @@ export function FAQ() {
                       isOpen ? "grid-rows-[1fr] opacity-100 pb-6" : "grid-rows-[0fr] opacity-0"
                     }`}
                   >
-                    <p className="overflow-hidden text-ivory/70 text-pretty pr-8">{f.a}</p>
+                    <p className="overflow-hidden text-base text-espresso/75 leading-relaxed pr-8">{f.a}</p>
                   </div>
                 </li>
               );

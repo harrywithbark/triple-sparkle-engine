@@ -9,6 +9,7 @@ import { PortfolioMarquee } from "@/components/PortfolioMarquee";
 import { Testimonials } from "@/components/Testimonials";
 import { FAQ } from "@/components/FAQ";
 import { ContactFooter } from "@/components/ContactFooter";
+import { TrustBanner } from "@/components/TrustBanner";
 import { MobileDock } from "@/components/MobileDock";
 import { WhatsAppFAB } from "@/components/WhatsAppFAB";
 import { FirstVisitOffer } from "@/components/FirstVisitOffer";
@@ -41,10 +42,11 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <main className="bg-onyx text-ivory min-h-screen pb-20 md:pb-0">
+    <main className="bg-cream text-espresso min-h-screen pb-20 md:pb-0">
       <Navbar />
       <Hero />
       <SocialProofStrip />
+      <TrustBanner />
       <TeamProfiles />
       <StudioStory />
       <ServiceMenu />

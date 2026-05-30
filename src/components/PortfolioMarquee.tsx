@@ -15,7 +15,7 @@ function Row({ imgs, dir }: { imgs: string[]; dir: "left" | "right" }) {
     <div className="overflow-hidden">
       <div className={`flex gap-4 md:gap-6 marquee-track ${cls} will-change-transform`}>
         {[...imgs, ...imgs, ...imgs].map((src, i) => (
-          <div key={i} className="shrink-0 w-[62vw] sm:w-[42vw] md:w-[28vw] lg:w-[22vw] aspect-[4/5] overflow-hidden border border-white/10">
+          <div key={i} className="shrink-0 w-[62vw] sm:w-[42vw] md:w-[28vw] lg:w-[22vw] aspect-[4/5] overflow-hidden border border-cashmere rounded-lg">
             <img
               src={src}
               alt="Triple 777 client transformation"
@@ -33,17 +33,17 @@ function Row({ imgs, dir }: { imgs: string[]; dir: "left" | "right" }) {
 
 export function PortfolioMarquee() {
   return (
-    <section id="portfolio" className="py-24 md:py-36 bg-onyx overflow-hidden">
+    <section id="portfolio" className="py-24 md:py-36 bg-cashmere/30 overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 md:px-10 mb-14">
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
             <div className="max-w-xl">
-              <span className="text-[10px] uppercase tracking-[0.35em] text-gold">Recent Work</span>
-              <h2 className="mt-4 font-display text-4xl md:text-6xl text-ivory text-balance">
-                A portfolio you can <em className="not-italic text-gold">scroll through.</em>
+              <span className="text-[10px] uppercase tracking-[0.35em] text-walnut font-medium">Recent Work</span>
+              <h2 className="mt-4 font-display text-4xl md:text-6xl text-espresso text-balance">
+                A portfolio you can <em className="not-italic text-walnut">scroll through.</em>
               </h2>
             </div>
-            <p className="text-ivory/65 max-w-sm text-sm">
+            <p className="text-base text-espresso/65 max-w-sm">
               Real clients. Real transformations. Hover or touch to pause.
             </p>
           </div>

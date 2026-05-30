@@ -7,10 +7,10 @@ export function WhatsAppFAB() {
       href={SITE.whatsapp}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat on WhatsApp"
-      className="fixed z-40 right-4 md:right-6 bottom-[88px] md:bottom-6 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl shadow-black/40 cta-breathe"
+      aria-label="Contact us on WhatsApp"
+      className="md:hidden fixed bottom-20 right-6 z-40 flex items-center justify-center w-14 h-14 bg-emerald-600 rounded-full shadow-lg hover:bg-emerald-700 transition-colors"
     >
-      <MessageCircle className="w-6 h-6" fill="currentColor" />
+      <MessageCircle className="w-6 h-6 text-white" aria-hidden="true" />
     </a>
   );
 }
